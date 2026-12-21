@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "latestVersionCode": 60,
+  "latestVersionName": "2.3.0",
+  "releasedAt": "2026-12-21",
+  "minSupportedVersionCode": 50,
+  "changelog": [
+    "新增「复习冲刺」主板块：2×2 KPI、阶段大卡、日期段焦点、行内备注、考期清零与梯队策略",
+    "升级 4 Tab 导航与设置菜单瘦身，新增 4 套低饱和护眼配色主题切换",
+    "Pro/SPro 支持 DSH 看图与扫描版 PDF 自动转图识别",
+    "新增应用内静默检测更新（四版本严格单渠道隔离 + SHA-256 强制校验）"
+  ],
+  "variants": {
+    "standard": {
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-standard.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-standard.apk"
+      ],
+      "sizeBytes": 5397165,
+      "sha256": "7e0c645a3ea51a3407dd07f43b42e2a6932935eaeac3cfd32c8f369531862663"
+    },
+    "s": {
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-s.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-s.apk"
+      ],
+      "sizeBytes": 5397165,
+      "sha256": "c5563ae7573dbf8a4a8f18bbcfaa74448b393fe24cfa8d87ec4d95335d931a7d"
+    },
+    "pro": {
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-pro.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-pro.apk"
+      ],
+      "sizeBytes": 5579289,
+      "sha256": "2ed66974509cf409645f0530e05400fbd5c55ab862f3bc76be3d161bd3de047c"
+    },
+    "spro": {
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-spro.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.0/yiqiban-2.3.0-spro.apk"
+      ],
+      "sizeBytes": 5595781,
+      "sha256": "8feb7ea50306d7ea0f6b8a78c0fc0231ab1491200dca63784b9ee329a091aec4"
+    }
+  }
+}
