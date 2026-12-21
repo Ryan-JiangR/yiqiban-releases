@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
-  "latestVersionCode": 61,
-  "latestVersionName": "2.3.1",
+  "latestVersionCode": 62,
+  "latestVersionName": "2.3.2",
   "releasedAt": "2026-12-21",
   "minSupportedVersionCode": 50,
   "changelog": [
-    "复习冲刺导入弹窗新增「选择 .md 文件」，支持直接选取本地 Markdown/TXT 文件自动识别编码并预览阶段与任务数",
-    "导入弹窗新增「复制 AI 提示词」，一键复制标准格式提示词给任意 AI 生成可直接导入的 .md 文件",
+    "内置官方更新源地址，开箱即用无需手动粘贴 update.json，并支持 ghfast.top 镜像回退与 UTF-8 BOM 兼容",
+    "打通应用内小办 AI 与复习冲刺板块：支持读取复习进度分析、新增 propose_review_sprint 工具直接起草并确认导入复习计划",
+    "全面修复：追加合并阶段 ID 冲突、手动任务缺起止日期、倒序日期纠偏、小屏弹窗滚动及跨协议重定向问题",
     "仅面向 Pro 与 SPro 渠道推送，普通版与 S 版保持 v2.3.0 不受影响"
   ],
   "variants": {
     "pro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.1/yiqiban-2.3.1-pro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.2/yiqiban-2.3.2-pro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.1/yiqiban-2.3.1-pro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.2/yiqiban-2.3.2-pro.apk"
       ],
-      "sizeBytes": 5579293,
-      "sha256": "9427be0568c8630877c4ca6a68d48b635c3004cb2738740f3ec838ce4ebbac15"
+      "sizeBytes": 5579289,
+      "sha256": "7652cae1e4aa2a4b9e02513cd83b65ffc29da035ed1f135afd2ce90dcae065bd"
     },
     "spro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.1/yiqiban-2.3.1-spro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.2/yiqiban-2.3.2-spro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.1/yiqiban-2.3.1-spro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.2/yiqiban-2.3.2-spro.apk"
       ],
-      "sizeBytes": 5595781,
-      "sha256": "18cfd6a7ee9dee40c4587939639e278f9d5bd0887ee6c2728768bff69b324733"
+      "sizeBytes": 5612161,
+      "sha256": "c4c2bd0dfbbdd9dc0db01870a3cb5c7ca1776359413ca986fe10bb6df75bb305"
     }
   }
 }
