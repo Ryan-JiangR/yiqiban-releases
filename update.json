@@ -1,31 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersionCode": 63,
-  "latestVersionName": "2.3.3",
-  "releasedAt": "2026-12-21",
+  "latestVersionCode": 64,
+  "latestVersionName": "2.3.4",
+  "releasedAt": "2026-12-22",
   "minSupportedVersionCode": 50,
   "changelog": [
-    "全面润色应用内文案与提示语，阅读更自然顺手",
-    "统一复习计划导入按钮与格式模板描述，操作更清晰",
-    "优化小办设置与连接提示，减少生涩术语",
-    "优化更新源设置与校验失败提示，使用体验更一致"
+    "复习计划每条任务新增「编辑」入口，可随时修改阶段、科目、日期、内容与备注",
+    "支持直接删除任意复习任务（含已导入的任务），调整计划更顺手",
+    "修改日期段后自动更新当前时段焦点匹配"
   ],
   "variants": {
     "pro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.3/yiqiban-2.3.3-pro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.4/yiqiban-2.3.4-pro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.3/yiqiban-2.3.3-pro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.4/yiqiban-2.3.4-pro.apk"
       ],
       "sizeBytes": 5579289,
-      "sha256": "e703aac0710f2fdd94665a2272e16be02ed62915c8c57bae22c163f636b82857"
-    },
-    "spro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.3/yiqiban-2.3.3-spro.apk",
-      "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.3/yiqiban-2.3.3-spro.apk"
-      ],
-      "sizeBytes": 5612161,
-      "sha256": "8b44d2da4fc7a2f25264ea1578bb46275e20bf7f370ee61c9dc679d1f2b3104b"
+      "sha256": "8e4d75b21561c3ba989c1ae2c2deb6d2ef3c1601365b06bb1f9a3f81e41d4d49"
     }
   }
 }
