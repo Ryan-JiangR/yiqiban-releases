@@ -17,6 +17,14 @@
       ],
       "sizeBytes": 5579289,
       "sha256": "8e4d75b21561c3ba989c1ae2c2deb6d2ef3c1601365b06bb1f9a3f81e41d4d49"
+    },
+    "spro": {
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.4/yiqiban-2.3.4-spro.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v2.3.4/yiqiban-2.3.4-spro.apk"
+      ],
+      "sizeBytes": 5612165,
+      "sha256": "879c973e05f549a9d286f8f384061cf7195fc2488b581bc6e940de2ead632ab4"
     }
   }
 }
