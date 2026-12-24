@@ -1,22 +1,23 @@
 {
   "schemaVersion": 1,
-  "latestVersionCode": 72,
-  "latestVersionName": "3.1.1",
-  "releasedAt": "2026-12-24",
-  "minSupportedVersionCode": 50,
+  "latestVersionCode": 73,
+  "latestVersionName": "3.1.2",
+  "releasedAt": "2026-12-24T12:53:25Z",
+  "minSupportedVersionCode": 1,
   "changelog": [
-    "手表端全面升级至 3.0.0：新增腕上表冠拨盘专注表盘、极简省电模式与近况顶栏胶囊",
-    "双端同步打通复习冲刺任务、专注时长与 4 套主题色温，手腕勾选自动回传手机",
-    "手表课表支持自由切换任意周次与非本周幽灵课，界面全面精简更清爽"
+    "修复霜雾纸白、石墨暖黑与午夜松墨主题下的线条与边框显示异常，同步状态栏与深色文字对比度",
+    "全面重构五款桌面小组件：跟随应用主题色、原生实时倒计时、全天节奏光轨、专注进度环及桌面一键勾选待办/复习",
+    "修复课表非本周课程重叠叠加与底格线穿透文字，新增整分钟实时时钟与小组件直达页面",
+    "修复考试编辑旋屏丢状态、复习/专注改动后自动同步及小组件勾选回写冲突，精简界面冗余提示"
   ],
   "variants": {
     "spro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.1/yiqiban-3.1.1-spro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.2/yiqiban-3.1.2-spro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.1/yiqiban-3.1.1-spro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.2/yiqiban-3.1.2-spro.apk"
       ],
-      "sizeBytes": 5661313,
-      "sha256": "b99b7f03739b665c7d927286ccb3e8691b5e642ecc677f86e5116c69cc2ede38"
+      "sizeBytes": 5677973,
+      "sha256": "50882fbd8f4a914bedd78d7ddb1655adbb1dd1aecdf1480cdfe2fe5ec030f5eb"
     }
   }
 }
