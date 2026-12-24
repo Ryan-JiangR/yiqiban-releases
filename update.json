@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "latestVersionCode": 70,
-  "latestVersionName": "3.0.0",
+  "latestVersionCode": 71,
+  "latestVersionName": "3.1.0",
   "releasedAt": "2026-12-24",
   "minSupportedVersionCode": 50,
   "changelog": [
-    "全新底部悬浮导航与单手操作布局，滑动切换更跟手，右侧悬浮球任意页面一键唤起小办",
-    "新增沉浸式专注中心：支持 25/45/60 分钟倒计时与正计时，联动复习任务与近 7 日专注记录",
-    "统一流畅弹簧动效与触感反馈，所有切换控件升级为平滑滑块",
-    "设置改为实时自动保存，精简多余说明与冗余按钮，界面更干净清爽"
+    "待办新增极速快输：输入「明天 14:30 高数 交作业」离线秒识日期、时间与课程",
+    "概览日程支持切换「今日时间轴」，自动串联课程、考试、待办与空档专注入口",
+    "课表画布更自由：支持快捷切周、行高调节、非本周幽灵课、此刻时间线、复制课程与 16 色板",
+    "专注时长支持 5-180 分钟自由滑块与目标调整，复习阶段与梯队可随时自由增删调序"
   ],
   "variants": {
     "spro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.0.0/yiqiban-3.0.0-spro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.0/yiqiban-3.1.0-spro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.0.0/yiqiban-3.0.0-spro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.0/yiqiban-3.1.0-spro.apk"
       ],
-      "sizeBytes": 5628545,
-      "sha256": "72f49618ca38eb87f8cb346b1f3944ad35e4f029a2716dddc720ad83d07d08bf"
+      "sizeBytes": 5661317,
+      "sha256": "dd433f61a4f98812007351d9e17360cd2257c56f54662d08cc9cf8173774a0a3"
     }
   }
 }
