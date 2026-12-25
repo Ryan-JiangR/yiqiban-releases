@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "latestVersionCode": 73,
-  "latestVersionName": "3.1.2",
-  "releasedAt": "2026-12-24T12:53:25Z",
+  "latestVersionCode": 74,
+  "latestVersionName": "3.2.0",
+  "releasedAt": "2026-12-25T04:29:32Z",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "修复霜雾纸白、石墨暖黑与午夜松墨主题下的线条与边框显示异常，同步状态栏与深色文字对比度",
-    "全面重构五款桌面小组件：跟随应用主题色、原生实时倒计时、全天节奏光轨、专注进度环及桌面一键勾选待办/复习",
-    "修复课表非本周课程重叠叠加与底格线穿透文字，新增整分钟实时时钟与小组件直达页面",
-    "修复考试编辑旋屏丢状态、复习/专注改动后自动同步及小组件勾选回写冲突，精简界面冗余提示"
+    "悬浮底栏与右侧快捷球严格等高齐平，新增底部渐隐羽化过渡",
+    "课表画布左上角改为当前月份，优化七列卡片留白与视觉精致度",
+    "全应用主卡片统一细腻描边，课程详情新增一键专注并移除空态占位框",
+    "全面精简复习、待办、手表同步、作息与备份等页面的冗余文案与未完成入口"
   ],
   "variants": {
     "spro": {
-      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.2/yiqiban-3.1.2-spro.apk",
+      "url": "https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.2.0/yiqiban-3.2.0-spro.apk",
       "mirrors": [
-        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.1.2/yiqiban-3.1.2-spro.apk"
+        "https://ghfast.top/https://github.com/Ryan-JiangR/yiqiban-releases/releases/download/v3.2.0/yiqiban-3.2.0-spro.apk"
       ],
       "sizeBytes": 5677973,
-      "sha256": "50882fbd8f4a914bedd78d7ddb1655adbb1dd1aecdf1480cdfe2fe5ec030f5eb"
+      "sha256": "94b312bae95e32abe89e8b6270540c81634e1f598fef97740689f3dd69fcc0eb"
     }
   }
 }
